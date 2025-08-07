@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LiquidHeritage - Valorisation des boissons</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#discover">Découvrir</a></li>
+            <li><a href="#history">Histoire</a></li>
+            <li><a href="#mixology">Mixologie</a></li>
+            <li><a href="#events">Événements</a></li>
+        </ul>
+    </nav>
+
+    <header id="home">
+        <h1 class="logo">LiquidHeritage</h1>
+        <p class="tagline">Découvrez l'art et la culture des boissons à travers les âges et les continents</p>
+        <a href="#discover" class="cta-button">Explorer</a>
+    </header>
+
+    <section id="discover">
+        <h2 class="section-title">Découvrir</h2>
+        <div class="categories">
+            <div class="category-card">
+                <div class="category-img" style="background-image: url('https://images.unsplash.com/photo-1551029506-0807df4e2031?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80');"></div>
+                <div class="category-info">
+                    <h3>Vins & Champagnes</h3>
+                    <p>Explorez les cépages et terroirs du monde entier, des grands crus aux pépites méconnues.</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-img" style="background-image: url('https://images.unsplash.com/photo-1600788886242-5c96aabe3757?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80');"></div>
+                <div class="category-info">
+                    <h3>Spiritueux</h3>
+                    <p>Whisky, gin, rhum, vodka... Plongez dans l'univers des alcools distillés.</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-img" style="background-image: url('https://images.unsplash.com/photo-1606921231189-01a9b679e0ad?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80');"></div>
+                <div class="category-info">
+                    <h3>Cocktails</h3>
+                    <p>Classiques intemporels et créations innovantes, l'art du mixologue à portée de main.</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-img" style="background-image: url('https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80');"></div>
+                <div class="category-info">
+                    <h3>Boissons traditionnelles</h3>
+                    <p>Découvrez les breuvages ancestraux et leurs histoires fascinantes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="history">
+        <h2 class="section-title">Histoire des Boissons</h2>
+        <div class="timeline">
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <h3>6000 av. J.-C.</h3>
+                    <p>Premières traces de production de vin en Géorgie et en Iran.</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-content">
+                    <h3>3000 av. J.-C.</h3>
+                    <p>Les Égyptiens développent la bière, boisson de base de leur alimentation.</p>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <h3>800 ap. J.-C.</h3>
+                    <p>Apparition de la distillation par les alchimistes arabes.</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-content">
+                    <h3>17e siècle</h3>
+                    <p>Développement des premières eaux-de-vie et liqueurs en Europe.</p>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <h3>19e siècle</h3>
+                    <p>Naissance des cocktails modernes aux États-Unis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="mixology">
+        <h2 class="section-title">Générateur de Cocktails</h2>
+        <div class="cocktail-generator">
+            <div class="form-group">
+                <label for="base-alcohol">Alcool de base :</label>
+                <select id="base-alcohol">
+                    <option value="any">Peu importe</option>
+                    <option value="gin">Gin</option>
+                    <option value="vodka">Vodka</option>
+                    <option value="whisky">Whisky</option>
+                    <option value="rhum">Rhum</option>
+                    <option value="tequila">Tequila</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="flavor">Profil de saveur :</label>
+                <select id="flavor">
+                    <option value="any">Peu importe</option>
+                    <option value="fruity">Fruité</option>
+                    <option value="sour">Acide</option>
+                    <option value="sweet">Sucré</option>
+                    <option value="bitter">Amer</option>
+                    <option value="spicy">Épicé</option>
+                </select>
+            </div>
+            <button id="generate-btn">Générer un cocktail</button>
+            <div id="cocktail-result"></div>
+        </div>
+    </section>
+
+    <section id="events">
+        <h2 class="section-title">Événements à venir</h2>
+        <div class="events">
+            <div class="event-card">
+                <div class="event-date">15 OCTOBRE 2025</div>
+                <div class="event-info">
+                    <h3>Dégustation de whiskies japonais</h3>
+                    <p>Découvrez les subtilités des whiskies nippons avec notre expert certifié.</p>
+                    <p>Lieu : Bar Le Sakura, Ouidah</p>
+                </div>
+            </div>
+            <div class="event-card">
+                <div class="event-date">22 NOVEMBRE 2025</div>
+                <div class="event-info">
+                    <h3>Atelier mixologie pour débutants</h3>
+                    <p>Apprenez les bases pour préparer 5 cocktails classiques chez vous.</p>
+                    <p>Lieu : École de Mixologie, Porto-Novo</p>
+                </div>
+            </div>
+            <div class="event-card">
+                <div class="event-date">10 DÉCEMBRE 2025</div>
+                <div class="event-info">
+                    <h3>Rencontre avec un vigneron bio</h3>
+                    <p>Échangez avec Pierre Durand sur les défis de la viticulture biologique.</p>
+                    <p>Lieu : Plage érevan , Cotonou</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <h3>LiquidHeritage</h3>
+        <p>Valoriser la culture des boissons à travers les âges</p>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p>&copy; 2025 LiquidHeritage. Tous droits réservés.</p>
+    </footer>
+
+   <script src="script.js"></script>
+</html>
